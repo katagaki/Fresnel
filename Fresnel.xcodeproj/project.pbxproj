@@ -18,6 +18,7 @@
 		78D6B3B59537F2DCB12DDE3E /* XStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EA4DDD2389A18E901AB5A6 /* XStatus.swift */; };
 		9830453EFEB79272386B7F57 /* StatusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4890F7887929298549D6FB9 /* StatusStore.swift */; };
 		9953FD49F6246CDC7E08C642 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 33198B40CD4463762DCADBFA /* Assets.xcassets */; };
+		E44EF241C71140AB8787B2E0 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = DBFF1A6DD65040A9A69DEAF5 /* AppIcon.icon */; };
 		A7224910A28F29A2D367F444 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 742F6BC8D01C03F18CE03C4D /* Localizable.xcstrings */; };
 		ABFA9B21F55158E18E3116F0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFAEBF17B4757EF4E1F25243 /* Models.swift */; };
 		AF4E074C6701BA701190A037 /* HostedPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E341F4A2327001846B90717 /* HostedPages.swift */; };
@@ -33,6 +34,7 @@
 		23C6BEC95ABF6E66A216FD25 /* Fresnel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Fresnel.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		292F77C7C04AD9A89560CF5D /* Providers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Providers.swift; sourceTree = "<group>"; };
 		33198B40CD4463762DCADBFA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DBFF1A6DD65040A9A69DEAF5 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		3E341F4A2327001846B90717 /* HostedPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostedPages.swift; sourceTree = "<group>"; };
 		58379DBAC4134881BD8AE897 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
 		733C53CFCE5D835980B2E435 /* Probe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Probe.swift; sourceTree = "<group>"; };
@@ -54,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				33198B40CD4463762DCADBFA /* Assets.xcassets */,
+				DBFF1A6DD65040A9A69DEAF5 /* AppIcon.icon */,
 				901D4249AD86B91C76AFC784 /* FresnelApp.swift */,
 				742F6BC8D01C03F18CE03C4D /* Localizable.xcstrings */,
 				E1D9B240C4D3A1DAD8D84627 /* Catalog */,
@@ -216,6 +219,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9953FD49F6246CDC7E08C642 /* Assets.xcassets in Resources */,
+				E44EF241C71140AB8787B2E0 /* AppIcon.icon in Resources */,
 				A7224910A28F29A2D367F444 /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -252,7 +256,7 @@
 		0FD05A3B23874DB3359BD420 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
@@ -280,7 +284,7 @@
 		8D345904ACC1CE50873C3457 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;

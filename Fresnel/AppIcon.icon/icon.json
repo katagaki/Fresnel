@@ -1,0 +1,243 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "display-p3:0.13725,0.16078,0.20000,1.00000",
+      "display-p3:0.02745,0.04314,0.06275,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "name": "Port",
+      "layers": [
+        {
+          "name": "Port",
+          "image-name": "Port.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "display-p3:1.00000,0.45882,0.42745,1.00000",
+                  "display-p3:1.00000,0.07059,0.19216,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 1,
+                    "y": 0.35
+                  },
+                  "stop": {
+                    "x": 0,
+                    "y": 0.35
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:1.00000,0.45882,0.42745,1.00000",
+                  "display-p3:1.00000,0.07059,0.19216,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 1,
+                    "y": 0.35
+                  },
+                  "stop": {
+                    "x": 0,
+                    "y": 0.35
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "display-p3:0.70196,0.70196,0.70196,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 1
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.32
+      }
+    },
+    {
+      "name": "Starboard",
+      "layers": [
+        {
+          "name": "Starboard",
+          "image-name": "Starboard.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "display-p3:0.44314,1.00000,0.74510,1.00000",
+                  "display-p3:0.00000,0.87059,0.50980,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0,
+                    "y": 0.35
+                  },
+                  "stop": {
+                    "x": 1,
+                    "y": 0.35
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:0.44314,1.00000,0.74510,1.00000",
+                  "display-p3:0.00000,0.87059,0.50980,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0,
+                    "y": 0.35
+                  },
+                  "stop": {
+                    "x": 1,
+                    "y": 0.35
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "display-p3:1.00000,1.00000,1.00000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "layer-color",
+        "opacity": 1
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.32
+      }
+    },
+    {
+      "name": "Tower",
+      "layers": [
+        {
+          "name": "Tower",
+          "image-name": "Tower.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "linear-gradient": [
+                  "display-p3:1.00000,1.00000,1.00000,1.00000",
+                  "display-p3:0.86275,0.89020,0.93725,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 0
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "linear-gradient": [
+                  "display-p3:1.00000,1.00000,1.00000,1.00000",
+                  "display-p3:0.86275,0.89020,0.93725,1.00000"
+                ],
+                "orientation": {
+                  "start": {
+                    "x": 0.5,
+                    "y": 0
+                  },
+                  "stop": {
+                    "x": 0.5,
+                    "y": 1
+                  }
+                }
+              }
+            },
+            {
+              "appearance": "tinted",
+              "value": {
+                "solid": "display-p3:0.92549,0.92549,0.92549,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.38
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.16
+      }
+    },
+    {
+      "name": "Light spill",
+      "layers": [
+        {
+          "name": "Halo",
+          "image-name": "Halo.png",
+          "fill": "automatic",
+          "opacity-specializations": [
+            {
+              "value": 1
+            },
+            {
+              "appearance": "tinted",
+              "value": 0.12
+            }
+          ],
+          "glass": false
+        }
+      ],
+      "specular": false,
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared",
+    "circles": [
+      "watchOS"
+    ]
+  }
+}
