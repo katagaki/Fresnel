@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05D6873402B547FA8096EC61 /* StatusMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8C862BBC6540737E081E42D /* StatusMark.swift */; };
+		11C4264CFD367D19DF4A35E0 /* Feed.swift in Sources */ = {isa = PBXBuildFile; fileRef = B04590D2F05300EEE7527046 /* Feed.swift */; };
+		4349A5FDE37A3953C9F56F0D /* BoardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58379DBAC4134881BD8AE897 /* BoardView.swift */; };
+		4896B7C8482D68A4A3DFC2B3 /* Providers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292F77C7C04AD9A89560CF5D /* Providers.swift */; };
+		507B1EF8C2A6AE94B007C589 /* MoreMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B26B70FAA339BAD0C7FBF7F /* MoreMenu.swift */; };
+		616B085656CB14E6E0FA8EDA /* Fetcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CFE4F3D24D9F05D6E396DD8 /* Fetcher.swift */; };
+		6A3F4070B411BAC3F3CC7C6D /* Probe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 733C53CFCE5D835980B2E435 /* Probe.swift */; };
+		6AE9BCF69332B1B00BFB4E4C /* FresnelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901D4249AD86B91C76AFC784 /* FresnelApp.swift */; };
+		78D6B3B59537F2DCB12DDE3E /* XStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15EA4DDD2389A18E901AB5A6 /* XStatus.swift */; };
+		9830453EFEB79272386B7F57 /* StatusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4890F7887929298549D6FB9 /* StatusStore.swift */; };
+		9953FD49F6246CDC7E08C642 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 33198B40CD4463762DCADBFA /* Assets.xcassets */; };
+		A7224910A28F29A2D367F444 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 742F6BC8D01C03F18CE03C4D /* Localizable.xcstrings */; };
+		ABFA9B21F55158E18E3116F0 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFAEBF17B4757EF4E1F25243 /* Models.swift */; };
+		AF4E074C6701BA701190A037 /* HostedPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E341F4A2327001846B90717 /* HostedPages.swift */; };
+		CDD9751FAD19000FD0FDF0B5 /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D00A9660C0D72A56175DCCCA /* FeedView.swift */; };
+		D8A7DCC271944CB77A71D71D /* IncidentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0B457259542F1412B46C458 /* IncidentStore.swift */; };
+		E45964ECFA17F44EDAADD725 /* ServiceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF1F0B60C3705548AE6CD93F /* ServiceDetailView.swift */; };
+		E90ACF6651496E32C41133E5 /* Catalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A5C1E0BF36742EA852E14F0 /* Catalog.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15EA4DDD2389A18E901AB5A6 /* XStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XStatus.swift; sourceTree = "<group>"; };
+		1CFE4F3D24D9F05D6E396DD8 /* Fetcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fetcher.swift; sourceTree = "<group>"; };
+		23C6BEC95ABF6E66A216FD25 /* Fresnel.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Fresnel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		292F77C7C04AD9A89560CF5D /* Providers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Providers.swift; sourceTree = "<group>"; };
+		33198B40CD4463762DCADBFA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3E341F4A2327001846B90717 /* HostedPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostedPages.swift; sourceTree = "<group>"; };
+		58379DBAC4134881BD8AE897 /* BoardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardView.swift; sourceTree = "<group>"; };
+		733C53CFCE5D835980B2E435 /* Probe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Probe.swift; sourceTree = "<group>"; };
+		742F6BC8D01C03F18CE03C4D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		7B26B70FAA339BAD0C7FBF7F /* MoreMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreMenu.swift; sourceTree = "<group>"; };
+		8A5C1E0BF36742EA852E14F0 /* Catalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Catalog.swift; sourceTree = "<group>"; };
+		901D4249AD86B91C76AFC784 /* FresnelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FresnelApp.swift; sourceTree = "<group>"; };
+		B04590D2F05300EEE7527046 /* Feed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Feed.swift; sourceTree = "<group>"; };
+		BFAEBF17B4757EF4E1F25243 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C4890F7887929298549D6FB9 /* StatusStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusStore.swift; sourceTree = "<group>"; };
+		D00A9660C0D72A56175DCCCA /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		D8C862BBC6540737E081E42D /* StatusMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusMark.swift; sourceTree = "<group>"; };
+		E0B457259542F1412B46C458 /* IncidentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncidentStore.swift; sourceTree = "<group>"; };
+		FF1F0B60C3705548AE6CD93F /* ServiceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1B0BFB2CE6CF6CE2F288C88C /* Fresnel */ = {
+			isa = PBXGroup;
+			children = (
+				33198B40CD4463762DCADBFA /* Assets.xcassets */,
+				901D4249AD86B91C76AFC784 /* FresnelApp.swift */,
+				742F6BC8D01C03F18CE03C4D /* Localizable.xcstrings */,
+				E1D9B240C4D3A1DAD8D84627 /* Catalog */,
+				C9BD8984B1563F9CAD8A78D4 /* Fetching */,
+				7DA1936AFE1B7D70818DA1DA /* Models */,
+				9234D72FACB8588F7D7D0D49 /* Store */,
+				F6F82774CF9AB4587C716404 /* Views */,
+			);
+			path = Fresnel;
+			sourceTree = "<group>";
+		};
+		3052448C11500ECB6D08B8C5 = {
+			isa = PBXGroup;
+			children = (
+				1B0BFB2CE6CF6CE2F288C88C /* Fresnel */,
+				8100336CFCFC83B2343FCDCE /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7DA1936AFE1B7D70818DA1DA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BFAEBF17B4757EF4E1F25243 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8100336CFCFC83B2343FCDCE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23C6BEC95ABF6E66A216FD25 /* Fresnel.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9234D72FACB8588F7D7D0D49 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				E0B457259542F1412B46C458 /* IncidentStore.swift */,
+				C4890F7887929298549D6FB9 /* StatusStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		C9BD8984B1563F9CAD8A78D4 /* Fetching */ = {
+			isa = PBXGroup;
+			children = (
+				B04590D2F05300EEE7527046 /* Feed.swift */,
+				1CFE4F3D24D9F05D6E396DD8 /* Fetcher.swift */,
+				3E341F4A2327001846B90717 /* HostedPages.swift */,
+				733C53CFCE5D835980B2E435 /* Probe.swift */,
+				292F77C7C04AD9A89560CF5D /* Providers.swift */,
+				15EA4DDD2389A18E901AB5A6 /* XStatus.swift */,
+			);
+			path = Fetching;
+			sourceTree = "<group>";
+		};
+		E1D9B240C4D3A1DAD8D84627 /* Catalog */ = {
+			isa = PBXGroup;
+			children = (
+				8A5C1E0BF36742EA852E14F0 /* Catalog.swift */,
+			);
+			path = Catalog;
+			sourceTree = "<group>";
+		};
+		F6F82774CF9AB4587C716404 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				58379DBAC4134881BD8AE897 /* BoardView.swift */,
+				D00A9660C0D72A56175DCCCA /* FeedView.swift */,
+				7B26B70FAA339BAD0C7FBF7F /* MoreMenu.swift */,
+				FF1F0B60C3705548AE6CD93F /* ServiceDetailView.swift */,
+				D8C862BBC6540737E081E42D /* StatusMark.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80D0E8DA27475E88882EF465 /* Fresnel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D29DEFC836F79DCCCB58CCD1 /* Build configuration list for PBXNativeTarget "Fresnel" */;
+			buildPhases = (
+				247B6AACD3F6F6C25D09F56B /* Sources */,
+				E0A220DA7B9C409BB413BA5B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fresnel;
+			packageProductDependencies = (
+			);
+			productName = Fresnel;
+			productReference = 23C6BEC95ABF6E66A216FD25 /* Fresnel.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D9863F74BB18DAC33BE4E6C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					80D0E8DA27475E88882EF465 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = B0824F1B167D940BB3089242 /* Build configuration list for PBXProject "Fresnel" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				bg,
+				cs,
+				da,
+				de,
+				el,
+				en,
+				es,
+				et,
+				fi,
+				fr,
+				ga,
+				hr,
+				hu,
+				it,
+				ja,
+				ko,
+				lt,
+				lv,
+				mt,
+				nl,
+				pl,
+				"pt-PT",
+				ro,
+				sk,
+				sl,
+				sv,
+			);
+			mainGroup = 3052448C11500ECB6D08B8C5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8100336CFCFC83B2343FCDCE /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				80D0E8DA27475E88882EF465 /* Fresnel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E0A220DA7B9C409BB413BA5B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9953FD49F6246CDC7E08C642 /* Assets.xcassets in Resources */,
+				A7224910A28F29A2D367F444 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		247B6AACD3F6F6C25D09F56B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4349A5FDE37A3953C9F56F0D /* BoardView.swift in Sources */,
+				E90ACF6651496E32C41133E5 /* Catalog.swift in Sources */,
+				11C4264CFD367D19DF4A35E0 /* Feed.swift in Sources */,
+				CDD9751FAD19000FD0FDF0B5 /* FeedView.swift in Sources */,
+				616B085656CB14E6E0FA8EDA /* Fetcher.swift in Sources */,
+				6AE9BCF69332B1B00BFB4E4C /* FresnelApp.swift in Sources */,
+				AF4E074C6701BA701190A037 /* HostedPages.swift in Sources */,
+				D8A7DCC271944CB77A71D71D /* IncidentStore.swift in Sources */,
+				ABFA9B21F55158E18E3116F0 /* Models.swift in Sources */,
+				507B1EF8C2A6AE94B007C589 /* MoreMenu.swift in Sources */,
+				6A3F4070B411BAC3F3CC7C6D /* Probe.swift in Sources */,
+				4896B7C8482D68A4A3DFC2B3 /* Providers.swift in Sources */,
+				E45964ECFA17F44EDAADD725 /* ServiceDetailView.swift in Sources */,
+				05D6873402B547FA8096EC61 /* StatusMark.swift in Sources */,
+				9830453EFEB79272386B7F57 /* StatusStore.swift in Sources */,
+				78D6B3B59537F2DCB12DDE3E /* XStatus.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0FD05A3B23874DB3359BD420 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fresnel;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tsubuzaki.Fresnel;
+				PRODUCT_NAME = Fresnel;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8D345904ACC1CE50873C3457 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fresnel;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.tsubuzaki.Fresnel;
+				PRODUCT_NAME = Fresnel;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8F00771516C21CA35CC57765 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F2D43555D5864A69B450FE19 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B0824F1B167D940BB3089242 /* Build configuration list for PBXProject "Fresnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F00771516C21CA35CC57765 /* Debug */,
+				F2D43555D5864A69B450FE19 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D29DEFC836F79DCCCB58CCD1 /* Build configuration list for PBXNativeTarget "Fresnel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0FD05A3B23874DB3359BD420 /* Debug */,
+				8D345904ACC1CE50873C3457 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D9863F74BB18DAC33BE4E6C6 /* Project object */;
+}
